@@ -1,9 +1,11 @@
 Recorded sounds in this folder: where each came from. Cut, filtered and levelled for the game.
-CC0 needs no credit. One needs it, and has it here and in the game: coconut-crack, "FOL_IMPACT_DROP_COCONUT_HIT_RODENTG3_JACKMENHORN.wav" by JackMenhorn, https://freesound.org/s/136494/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, trimmed.
+CC0 needs no credit. Four need it (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/) and are listed here and in src/audio/credits.ts for the game: coconut-crack, heron-croak, flint, vomit-roar. All trimmed.
 
 axe-chop: "Somebody cutting wood", felix.blume, https://freesound.org/people/felix.blume/sounds/355338/, CC0
 axe-chop: "Ax on log", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/ax-on-log-s0705.html, CC0
+bat-chatter: "Bats squeak in the small cave", Selector, https://freesound.org/s/404152/, CC0
 blow-ember: "Blowing on a candle.wav", jptalty, https://freesound.org/people/jptalty/sounds/573035/, CC0
+body-fall: "BODY FALL - V HVY - DIRT", leonelmail, https://freesound.org/s/504626/, CC0
 bow-drill: "Foley_Wood_Medium_Friction_Short_Sequence_Stereo.wav", Nox_Sound, https://freesound.org/people/Nox_Sound/sounds/699644/, CC0
 branch-snap: "Broken twigs #2", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/broken-twigs-2-s1300.html, CC0
 branch-snap: "Broken twigs #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/broken-twigs-1-s1299.html, CC0
@@ -13,6 +15,8 @@ cloth: "Cloth", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/cloth-s00
 coconut-crack: "FOL_IMPACT_DROP_COCONUT_HIT_RODENTG3_JACKMENHORN.wav", JackMenhorn, https://freesound.org/people/JackMenhorn/sounds/136494/, CC BY 4.0
 coconut-thud: "Hard Impact on Sand", Elements-Library, https://freesound.org/people/Elements-Library/sounds/683788/, CC0
 coconut-thud: "Heavy sand impacts.wav", 200221-WeanBekker, https://freesound.org/people/200221-WeanBekker/sounds/543699/, CC0
+cord-squeal: "Wood-squeak.m4a", jmarcosfer, https://freesound.org/s/520914/, CC0
+crab-run: "crab walking", stuniverso, https://freesound.org/s/761559/, CC0
 dig-sand: "Dig With a Shovel", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/dig-with-a-shovel-s1305.html, CC0
 drink-gulp: "Gulp - Hard Swallow", magnuswaker, https://freesound.org/people/magnuswaker/sounds/531755/, CC0
 drink-gulp: "Swallow Gulp Sound", haus.the.child, https://freesound.org/people/haus.the.child/sounds/829847/, CC0
@@ -25,26 +29,32 @@ fire-loop: "Big Branching Fire #1", Joseph Sardin / BigSoundBank, https://bigsou
 fish-flap: "fish slap ground or snow writhing wet.wav", kyles, https://freesound.org/people/kyles/sounds/450830/, CC0
 fish-flap: "Fish flopping over on sand", adviseme333, https://freesound.org/people/adviseme333/sounds/679389/, CC0
 flies: "Many flies", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/many-flies-s0822.html, CC0
+flint: "Firesteel.wav", Benboncan, https://freesound.org/s/66457/, CC BY 4.0
 footsteps-sand: "footsteps in wet coarse sand.wav", bruno.auzet, https://freesound.org/people/bruno.auzet/sounds/539175/, CC0
 footsteps-sand: "Footsteps on beach, sand and water", YannSauvin, https://freesound.org/people/YannSauvin/sounds/777609/, CC0
 gag: "Gagging Male.mp3", Julibellule, https://freesound.org/people/Julibellule/sounds/654686/, CC0
 gag: "Man cough #2", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/man-cough-2-s1657.html, CC0
+gecko-chirp: "gekko.mp3", mopedmetzger, https://freesound.org/s/351301/, CC0
 grass-pull: "Horse eating grass #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/horse-eating-grass-1-s0986.html, CC0
+grass-sizzle: "fuse2.wav", j1987, https://freesound.org/s/140715/, CC0
 gulls: "Gulls on the Harbor", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/gulls-on-the-harbor-s2573.html, CC0
 gut-fish: "Fish Cleaning (Wild).mp3", nathanvladimirovich, https://freesound.org/people/nathanvladimirovich/sounds/261848/, CC0
 gut-fish: "Gore (grapefruit) #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/gore-grapefruit-1-s2587.html, CC0
 hammer-pole: "Plant a wooden picket", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/plant-a-wooden-picket-s1389.html, CC0
 heartbeat: "Heartbeat #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/heartbeat-1-s0243.html, CC0
+heron-croak: "grey heron calls at night on lake", Garuda1982, https://freesound.org/s/645157/, CC BY 4.0
 juice-spill: "Drops of water #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/drops-of-water-1-s1384.html, CC0
 knife-cut: "Raw carrot cut #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/raw-carrot-cut-1-s1598.html, CC0
 knife-cut: "Raw carrot cut #2", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/raw-carrot-cut-2-s1599.html, CC0
 knife-cut: "Raw carrot cut #3", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/raw-carrot-cut-3-s1600.html, CC0
 leaves-lay: "tree_palm_leaves_rustling_softly.MP3", GigiPiet, https://freesound.org/people/GigiPiet/sounds/350699/, CC0
 leaves-rustle: "Feet in Leaves #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/feet-in-leaves-s0137.html, CC0
+lizard-hiss: "Angry snake hissing. OWI.wav", JesterWhoo, https://freesound.org/s/706977/, CC0
+mosquito: "Mosquito 1 Edit.wav", IanFSA, https://freesound.org/s/662970/, CC0
 night-insects: "Nocturnal Insects #4", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/nocturnal-insects-4-s1470.html, CC0
 off-screen: "Diarrhea - Toilet", Huminaatio, https://freesound.org/people/Huminaatio/sounds/346451/, CC0
 off-screen: "Flatulence #4", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/flatulence-4-s1031.html, CC0
-palm-shimmy: "Dog Climbing Clawing Up a Tree", qubodup, https://freesound.org/people/qubodup/sounds/827322/, CC0
+palm-shimmy: "Tree Bark - Close Rustling Sound", NikoletB, https://freesound.org/s/846406/, CC0
 rain-loop: "Summer Rain on Terrace", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/summer-rain-on-terrace-s1019.html, CC0
 retch: "Man vomiting #2", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/man-vomiting-2-s2497.html, CC0
 retch: "Man vomiting #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/man-vomiting-1-s2496.html, CC0
@@ -78,6 +88,8 @@ thunder: "Thunder #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/th
 thunder: "Thunder #2", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/thunder-2-s3113.html, CC0
 tropical-bird: "Australian aviary of Thoiry zoo #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/australian-aviary-of-thoiry-zoo-1-s1164.html, CC0
 tropical-bird: "Screaming Piha", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/screaming-piha-s1762.html, CC0
+vomit-roar: "TOONVox_Vomiting, Comedy", designerschoice (Nicholas Judy), https://freesound.org/s/805291/, CC BY 4.0
+vomit-splat: "Vomit, puking spilling water onto grass splat", SpliceSound, https://freesound.org/s/338116/, CC0
 wading: "Wading in Shallow Water.wav", ryansitz, https://freesound.org/people/ryansitz/sounds/342932/, CC0
 wading: "Walking through water", rosenberg3, https://freesound.org/people/rosenberg3/sounds/627004/, CC0
 water-dip: "Stick Splashing Water Around.aif", jc144940, https://freesound.org/people/jc144940/sounds/178730/, CC0
@@ -85,3 +97,4 @@ waves-loop: "Small Waves, Froth and Beach", Joseph Sardin / BigSoundBank, https:
 wind-loop: "Strong wind and trees #1", Joseph Sardin / BigSoundBank, https://bigsoundbank.com/strong-wind-and-trees-1-s1450.html, CC0
 wood-stack: "R15-80-Wooden Sticks.wav", craigsmith, https://freesound.org/people/craigsmith/sounds/481834/, CC0
 wood-stack: "Wooden Stick Taps", GammaGool, https://freesound.org/people/GammaGool/sounds/855313/, CC0
+yelp: "Hurt 1 - (Male)", Christopherderp, https://freesound.org/s/342229/, CC0
